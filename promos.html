@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Retail Management System - Hannah Davantes</title>
+    <!-- jQuery -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <!-- jQuery Validation Plugin -->
+    <script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.19.5/dist/jquery.validate.js"></script>
+    <!-- My custom styles -->
+    <link rel="stylesheet" href="styles/styles.css" />
+    <!-- Fontawesome -->
+    <script
+      src="https://kit.fontawesome.com/fefac4bb0f.js"
+      crossorigin="anonymous"
+    ></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+
+  <body>
+    <div class="container">
+      <ul class="sidebar">
+        <li class="sidebar__nav_item"><a href="/index.html">home</a></li>
+        <li class="sidebar__nav_item"><a href="/products.html">products</a></li>
+        <li class="sidebar__nav_item">
+          <a href="/customers.html">customers</a>
+        </li>
+        <li class="sidebar__nav_item"><a href="/orders.html">orders</a></li>
+        <li class="sidebar__nav_item--active">
+          <a href="/promos.html">promos</a>
+        </li>
+      </ul>
+      <div class="main">
+        <h1 class="header">Promos</h1>
+        <div id="alert-message"></div>
+        <table id="promos-table" class="table">
+          <thead class="table__head">
+            <tr>
+              <th>Product</th>
+              <th>Discount %</th>
+              <th>Start Date</th>
+              <th>End Date</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody class="table__body"></tbody>
+        </table>
+
+        <div class="form__container">
+          <h1>Add/Edit Promos</h1>
+          <form id="add-promos-form" class="form">
+            <input type="hidden" id="promo-id" value="0" />
+            <div class="form__input-group">
+              <label for="product-list" class="form__input-label"
+                >Product:</label
+              >
+              <select
+                class="form__input"
+                name="promo_product_list"
+                id="product-list"
+              >
+                <option value="" disabled selected>
+                  Please select a product
+                </option>
+              </select>
+            </div>
+            <div class="form__input-group">
+              <label for="discount-percent" class="form__input-label"
+                >Discount:</label
+              >
+              <select
+                class="form__input"
+                name="discount_list"
+                id="discount-list"
+              >
+                <option value="" disabled selected>
+                  Please select a discount
+                </option>
+              </select>
+            </div>
+
+            <div class="form__input-group">
+              <label for="promo-start-date" class="form__input-label"
+                >Start Date:</label
+              >
+              <input
+                type="date"
+                class="form__input"
+                name="promo_start_date"
+                id="promo-start-date"
+              />
+            </div>
+
+            <div class="form__input-group">
+              <label for="promo-end-date" class="form__input-label"
+                >End Date:</label
+              >
+              <input
+                type="date"
+                class="form__input"
+                name="promo_end_date"
+                id="promo-end-date"
+              />
+            </div>
+
+            <div class="form__input-submit">
+              <button type="submit">Submit</button>
+            </div>
+            <div class="form__input-cancel">
+              <button type="button" id="btn-cancel">Cancel</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <!-- ✅ Important: close script properly -->
+    <script type="module" src="/js/promos.js"></script>
+  </body>
+</html>

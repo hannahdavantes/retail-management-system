@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Retail Management System - Hannah Davantes</title>
+    <!-- jQuery -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <!-- jQuery Validation Plugin -->
+    <script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.19.5/dist/jquery.validate.js"></script>
+    <!-- My custom styles -->
+    <link rel="stylesheet" href="styles/styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <ul class="sidebar">
+        <li class="sidebar__nav_item--active">
+          <a href="/index.html">home</a>
+        </li>
+        <li class="sidebar__nav_item">
+          <a href="/products.html">products</a>
+        </li>
+        <li class="sidebar__nav_item">
+          <a href="/customers.html">customers</a>
+        </li>
+        <li class="sidebar__nav_item"><a href="/orders.html">orders</a></li>
+        <li class="sidebar__nav_item"><a href="/promos.html">promos</a></li>
+      </ul>
+      <div class="main">
+        <h1 class="header">Retail Inventory System</h1>
+        <div class="dashboard">
+          <div class="dashboard--item">
+            <h1>Total Number of Products</h1>
+            <h2 id="product-count"></h2>
+          </div>
+
+          <div class="dashboard--item">
+            <h1>Products with low stock</h1>
+            <ul id="low-stock"></ul>
+          </div>
+
+          <div class="dashboard--item">
+            <h1>Hottest Products</h1>
+            <ul id="hottest-products"></ul>
+          </div>
+
+          <div class="dashboard--item">
+            <h1>Total Sales:</h1>
+            <h3 id="total-sales"></h3>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/js/index.js" />
+  </body>
+</html>
